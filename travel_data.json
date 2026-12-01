@@ -1,0 +1,62 @@
+[
+  {
+    "destination": "Goa",
+    "category": "attractions",
+    "text": "Goa attractions: Baga and Calangute beaches for nightlife and water sports, Fort Aguada for sunset views, Basilica of Bom Jesus and Se Cathedral in Old Goa for heritage, Dudhsagar Falls for nature, Palolem beach for a quiet getaway. Entry to most beaches is free; water sports cost Rs 500-2000."
+  },
+  {
+    "destination": "Goa",
+    "category": "accommodation",
+    "text": "Goa stay options: budget hostels and guesthouses Rs 600-1500 per night in Anjuna and Palolem, mid-range hotels Rs 2500-5000 in Calangute, luxury resorts Rs 8000+ in South Goa. Book early in December and January."
+  },
+  {
+    "destination": "Goa",
+    "category": "transport",
+    "text": "Goa transport: rent a scooter for Rs 400-500 per day, taxis are costly, Kadamba buses connect main towns cheaply. Dabolim and Mopa airports; Madgaon is the main railway station. Local food costs Rs 300-600 per meal."
+  },
+  {
+    "destination": "Goa",
+    "category": "tips",
+    "text": "Goa tips: best season is November to February, monsoon (June-September) has rough seas and many shacks close. Carry a valid licence for scooters, respect local rules on beaches, try fish thali and bebinca."
+  },
+  {
+    "destination": "Jaipur",
+    "category": "attractions",
+    "text": "Jaipur attractions: Amber Fort, City Palace, Hawa Mahal, Jantar Mantar, Nahargarh Fort for sunset, Jal Mahal, and bazaars like Johari and Bapu for shopping. Combined monument ticket costs about Rs 300-1000 for Indians."
+  },
+  {
+    "destination": "Jaipur",
+    "category": "accommodation",
+    "text": "Jaipur stay options: budget stays Rs 800-1800 near Bani Park and MI Road, mid-range heritage hotels Rs 3000-6000, palace hotels Rs 15000+. Haveli-style homestays give an authentic experience."
+  },
+  {
+    "destination": "Jaipur",
+    "category": "transport",
+    "text": "Jaipur transport: auto-rickshaws and app cabs are widely available, a full-day cab for sightseeing costs Rs 1800-2500. Jaipur Junction railway station and Sanganer airport connect to major cities. Meals cost Rs 200-500; try dal baati churma and laal maas."
+  },
+  {
+    "destination": "Jaipur",
+    "category": "tips",
+    "text": "Jaipur tips: best season is October to March, summers exceed 40C. Visit Amber Fort early morning to avoid crowds, bargain in bazaars, and keep two days minimum for the main sights."
+  },
+  {
+    "destination": "Munnar",
+    "category": "attractions",
+    "text": "Munnar attractions: tea plantations and Tea Museum, Eravikulam National Park for Nilgiri tahr, Mattupetty Dam, Echo Point, Top Station viewpoint, Attukal waterfalls, and Neelakurinji hills when in bloom. Eravikulam ticket is about Rs 200-400."
+  },
+  {
+    "destination": "Munnar",
+    "category": "accommodation",
+    "text": "Munnar stay options: homestays Rs 1000-2500, mid-range resorts Rs 3500-7000 with valley views, luxury tea-estate resorts Rs 10000+. Weekends and holidays fill quickly."
+  },
+  {
+    "destination": "Munnar",
+    "category": "transport",
+    "text": "Munnar transport: KSRTC buses from Ernakulam and Madurai, nearest railhead Aluva and airport Cochin about 110 km away. Local jeeps and taxis charge Rs 1500-2500 per day for sightseeing. Meals cost Rs 150-400."
+  },
+  {
+    "destination": "Munnar",
+    "category": "tips",
+    "text": "Munnar tips: best time is September to March, mornings are misty and cold so carry a light jacket, roads are winding so carry motion-sickness tablets, and avoid monsoon landslide-prone days."
+  }
+]
